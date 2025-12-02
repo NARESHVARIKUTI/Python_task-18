@@ -1,0 +1,33 @@
+,transaction_id,sale_amount,sale_date,customer_id,customer_name,product_name,product_category,sale_category,discount_eligible
+0,1,499.99,2025-07-01,C001,  John Doe  ,Laptop,Electronics,premium,yes
+1,2,15.5,,C002,Jane Smith,Mouse,Accessories,below-50,no
+2,3,45.0,2025-07-03,C003,,Keyboard,Accessories,below-50,no
+3,4,199.99,2025-07-04,C004,Alice Brown,Monitor,Electronics,midrange,no
+5,6,299.95,2025-07-06,C006,Emma Davis,Smartphone,Electronics,midrange,yes
+6,7,29.99,2025-07-07,C007,  Tom Clark  ,Headphones,Audio,below-50,no
+8,9,19.99,2025-07-09,C009,Mike Adams,Charger,Accessories,below-50,no
+9,10,249.99,2025-07-10,C010,Lisa Green,Smart Watch,Wearables,midrange,yes
+12,12,59.95,2025-07-12,C012,  Emily White  ,Speaker,Audio,budget,no
+13,13,79.99,2025-07-13,C013,Chris Black,Router,Networking,budget,no
+16,16,69.9,2025-07-16,C016,  Laura King  ,Microphone,Audio,budget,no
+18,18,25.0,2025-07-18,C018,Sophie Clark,Laptop Stand,Accessories,below-50,no
+19,19,12.99,2025-07-19,C019,  Paul Young  ,Hdmi Cable,Accessories,below-50,no
+21,21,49.99,2025-07-21,C021,Tom Brown,Bluetooth Speaker,Audio,below-50,no
+22,22,399.0,2025-07-22,C022,  Lily Adams  ,Smart Tv,Electronics,premium,yes
+24,24,299.99,2025-07-24,C024,Grace Kim,Vr Headset,Gaming,midrange,yes
+25,25,499.0,2025-07-25,C025,  Oliver Davis  ,Camera,Electronics,premium,yes
+27,27,19.99,2025-07-27,C027,Ethan Lee,Memory Card,Storage,below-50,no
+28,28,9.5,2025-07-28,C028,Ava Clark,Card Reader,Accessories,below-50,no
+30,30,14.99,2025-07-30,C030,Isabella White,Usb Hub,Accessories,below-50,no
+31,31,99.99,2025-07-31,C031,Liam Brown,Docking Station,Accessories,budget,no
+33,33,7.99,2025-08-01,C033,Mason Hall,Screen Protector,Accessories,below-50,no
+34,34,12.99,2025-08-02,C034,Charlotte King,Phone Case,Accessories,below-50,no
+37,37,79.99,2025-08-05,C037,  Lucas Clark  ,Gaming Keyboard,Gaming,budget,no
+39,39,15.0,2025-08-07,C039,Benjamin Evans,Usb Flash Drive,Storage,below-50,no
+40,40,19.99,2025-08-08,C040,Aria Wilson,Smart Bulb,Smart Home,below-50,no
+42,42,39.99,2025-08-10,C042,Chloe Harris,Wifi Extender,Networking,below-50,no
+43,43,49.5,2025-08-11,C043,Elijah Kim,Network Switch,Networking,below-50,no
+45,45,29.99,2025-08-13,C045,  Mason Lee  ,Stylus Pen,Accessories,below-50,no
+46,46,34.99,2025-08-14,C046,Avery Clark,Portable Speaker,Audio,below-50,no
+48,48,199.0,2025-08-16,C048,  Luna Green  ,Drone,Electronics,midrange,no
+49,49,149.99,2025-08-17,C049,Eli Adams,Action Camera,Electronics,midrange,no
